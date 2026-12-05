@@ -1,2 +1,2 @@
 # Opaq
-Offline PDF redactor &amp; privacy shield in Rust. Zero network code, self-verified redactions, and cryptographic proof receipts.
+Offline PDF redactor & privacy shield in Rust. No network code. Redactions are attacked by independent engines before delivery. Replayable integrity receipts
